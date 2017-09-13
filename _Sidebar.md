@@ -12,7 +12,7 @@
     * [nodejs](nodejs.md)
 * [測試](test.md)
     * [TDD](tdd.md)
-    * [CI](ci.md)
+    * [CI/CD](ci.md)
 * [上線](online.md)
     * [DevOps](DevOps.md)
 * [合作模式](team.md)
