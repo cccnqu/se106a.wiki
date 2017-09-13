@@ -3,7 +3,7 @@
     * [修課須知](https://github.com/cccnqu/ccc/wiki/courseKnowhow.md)
     * [課程地圖](https://github.com/cccnqu/ccc/wiki/course.md)
     * [程式區](../)
-* [簡介](introduction.md)
+* [簡介](overview.md)
     * [Model](model.md)
 * [分析](analysis.md)
     * [UML](uml.md)
