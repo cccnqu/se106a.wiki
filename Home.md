@@ -37,6 +37,8 @@
 [AppPublish]:appPublish.md
 [Gitflow]:gitflow.md
 [IDE]:ide.md
+[NodeJS]:nodejs.md
+[ElectronJS]:electronjs.md
 
 主題             | 說明       
 -----------------|-----------------------------------------------
