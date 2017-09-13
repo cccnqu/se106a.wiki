@@ -1,6 +1,4 @@
 # 案例研究 (Case Study)
 
-![](https://imgur.com/KknQAjd)
-![](https://imgur.com/qy7Hi3p)
+* [案例:族譜系統 -- 祖墳尋找](https://imgur.com/a/M0oqw)
 
-[img]https://i.imgur.com/qy7Hi3p.jpg[/img]
