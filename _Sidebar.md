@@ -3,14 +3,16 @@
 * [課程地圖](https://github.com/cccnqu/ccc/wiki/course.md)
 * [程式區](../)
 * [課程首頁](./)
-* [簡介](introduction.md)
+* [軟體工程](introduction.md)
+    * [Model](model.md)
 * [分析](analysis.md)
     * [UML](uml.md)
 * [實作](implementation.md)
     * [git](git.md)
     * [nodejs](nodejs.md)
-* [合作模式](model.md)
+* [合作模式](team.md)
     * [RUP](rup.md)
     * [agile](agile.md)
+    * [gitflow](gitflow.md)
 
 
