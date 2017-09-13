@@ -19,5 +19,6 @@
     * [RUP](rup.md)
     * [agile](agile.md)
     * [gitflow](gitflow.md)
+* [個案研究](case.md)
 
 
