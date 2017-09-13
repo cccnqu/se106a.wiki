@@ -58,7 +58,7 @@
 [markdown]:http://markdown.tw/
 [gfm]:https://github.github.com/gfm/
 
-1. 先 fork [se106a_resume](https://github.com/cccnqu/se106a) 專案
+1. 先 fork [se106a](https://github.com/cccnqu/se106a) 專案
 2. 在上述 fork 專案的 wiki 寫電子筆記 (用 [markdown] 與 github 擴充語法 [gfm])
 3. 準備一本《專用筆記本》，在上面手寫筆記！
 4. 期中期末評分會參考你的《電子筆記、手寫筆記與 github fork 專案的 commit log)。
@@ -67,13 +67,3 @@
 * 紙本書：[GitHub入門與實踐](http://www.books.com.tw/products/CN11260570)
 * 紙本書：[构建之法（第三版）](https://book.douban.com/subject/25965995/)
 * 線上課程：[CS 6300: Software Development Process (Software Engineering: Concepts and Practice)](https://www.udacity.com/course/software-development-process--ud805)
-
-## 授課規定
-
-[markdown]:http://markdown.tw/
-[gfm]:https://github.github.com/gfm/
-
-1. 先 fork [se106a_resume](https://github.com/cccnqu/se106a_resume) 專案
-2. 在上述 fork 專案的 wiki 寫電子筆記 (用 [markdown] 與 github 擴充語法 [gfm])
-3. 準備一本《專用筆記本》，在上面手寫筆記！
-4. 期中期末評分會參考你的《電子筆記、手寫筆記與 github fork 專案的 commit log)。
