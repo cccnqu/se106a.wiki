@@ -10,9 +10,14 @@
 * [實作](implementation.md)
     * [git](git.md)
     * [nodejs](nodejs.md)
+* [測試](test.md)
+    * [TDD](tdd.md)
+    * [CI](ci.md)
+* [上線](online.md)
+    * [DevOps](DevOps.md)
 * [合作模式](team.md)
     * [RUP](rup.md)
-    * [agile/TDD](agile.md)
+    * [agile](agile.md)
     * [gitflow](gitflow.md)
 
 
