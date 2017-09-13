@@ -36,11 +36,12 @@
 [WebHost]:webHost.md
 [AppPublish]:appPublish.md
 [Gitflow]:gitflow.md
+[IDE]:ide.md
 
 主題             | 說明       
 -----------------|-----------------------------------------------
 1 [軟體工程概論] | [Model] / [Requirement] / [Analysis] / [Implementation] /  [Test] / [Release]
-2 [程式實作]     | [NodeJS] / [ElectronJS]
+2 [程式實作]     | [NodeJS] / [ElectronJS]/ [IDE]
 3 [軟體測試]     | [TDD] / [CI] / [DevOps] 
 4 [專案管理]     | [Git] / [Schedule] / [RUP] / [Agile] / [XP] / [Scrum] / [Gitflow]
 5 [系統分析]     | [Object] / [UML] / [Refactor] / [DesignPattern] / [Verification]
