@@ -19,31 +19,6 @@ Bug 越晚發現代價愈高，分析錯誤代價最高 (幾何成長)。
 3. 中央大機房 => 個人電腦
 4. 工具原始 => 工具高級且眾多
 
-## XP (eXtreme Programming)
-
-1. Incremental planning
-2. Small release
-3. Simple design
-4. Test first
-5. Refactoring
-6. Pair Programming
-7. Continuous integration
-8. On-site customer
-
-## Scrum 
-
-Role
-
-1. Product Owner
-2. Team
-3. Scrum Master
-
-Process : https://classroom.udacity.com/courses/ud805/lessons/1771718546/concepts/4398989950923
-
-Product backlog => Sprint Planning (Sprint backlog) => 
-=> (Daily Scrum + 2-4 weeks Scrum) => Sprint Review => 
-=> Potentially Shippable Product
-
 ## 參考文獻
 
 * [你真的搞懂了什麼叫敏捷式 ( Agile ) 開發嗎?](https://www.projectup.net/article/view/id/15726)
