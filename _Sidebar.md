@@ -1,4 +1,4 @@
-* [課程:軟體工程](./)
+* [課程 : 軟體工程](./)
     * [教師：陳鍾誠](https://github.com/cccnqu/ccc/wiki/)
     * [修課須知](https://github.com/cccnqu/ccc/wiki/courseKnowhow.md)
     * [課程地圖](https://github.com/cccnqu/ccc/wiki/course.md)
