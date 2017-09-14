@@ -11,8 +11,8 @@
 [Test]:test.md
 [Release]:release.md
 [程式實作]:implementation.md
-[NodeJS]:nodejs
-[ElectronJS]:electronjs
+[NodeJS]:nodejs.md
+[ElectronJS]:electronjs.md
 [軟體測試]:test.md
 [TDD]:tdd.md
 [CI]:ci.md
@@ -37,8 +37,6 @@
 [AppPublish]:appPublish.md
 [Gitflow]:gitflow.md
 [IDE]:ide.md
-[NodeJS]:nodejs.md
-[ElectronJS]:electronjs.md
 
 主題             | 說明       
 -----------------|-----------------------------------------------
