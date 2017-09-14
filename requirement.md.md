@@ -44,8 +44,8 @@ S-Specification:
 
 https://classroom.udacity.com/courses/ud805/lessons/1729809167/concepts/6729086700923
 
-* Verification (Developer) : list check, complete, fi
-* Validation (Customer) : list check, prototyping, 
+* Verification (Developer) : list check, complete
+* Validation (Customer) : list check, prototyping
 * Risk Analysis
 
 ## Requirements Prioritization (優先順序)
