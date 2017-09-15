@@ -4,8 +4,8 @@
 
 上課時間 | 說明      | 影片連結
 --------|----------|----------------------
-20170915 | 簡介 | https://www.facebook.com/ccckmit/videos/10155529172201893/
-20170915 | github+markdown | https://www.facebook.com/ccckmit/videos/10155529264476893/
+20170915 | 簡介 | [facebook](https://www.facebook.com/ccckmit/videos/10155529172201893/)
+20170915 | github+markdown | [facebook](https://www.facebook.com/ccckmit/videos/10155529264476893/)
 
 
 
