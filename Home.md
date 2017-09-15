@@ -19,6 +19,7 @@
 [DevOps]:devOps.md
 [專案管理]:project.md
 [Git]:git.md
+[Github]:github.md
 [Schedule]:schedule.md
 [Agile]:agile.md
 [XP]:xp.md
@@ -44,7 +45,7 @@
 1 [軟體工程概論] | [Model] / [Requirement] / [Analysis] / [Implementation] /  [Test] / [Release]
 2 [程式實作]     | [NodeJS] / [ElectronJS]/ [PhoneGap/Cordova] / [IDE]
 3 [軟體測試]     | [TDD] / [CI] / [DevOps] 
-4 [專案管理]     | [Git] / [Schedule] / [RUP] / [Agile] / [XP] / [Scrum] / [Gitflow]
+4 [專案管理]     | [Git] / [Github] / [Gitflow] / [Schedule] / [RUP] / [Agile] / [XP] / [Scrum]
 5 [系統分析]     | [Object] / [UML] / [Refactor] / [DesignPattern] / [Verification]
 6 [產品發行]     | [Npm] / [WebHost] / [AppPublish]
 
