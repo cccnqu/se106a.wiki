@@ -6,6 +6,8 @@ master => branch (modify) => master
 
 ## Github Flow
 
+* [Git Flow 是什麼？為什麼需要這種東西？](http://gitbook.tw/chapters/gitflow/why-need-git-flow.html)
+
 參考： https://github.com/ituring/fizzbuzz/pulls
 
 1. Fork 想參與的專案 p 為 pf
@@ -16,4 +18,5 @@ master => branch (modify) => master
     * 需要幫助或意見時創建 pull request, 以 pull request 進行交流
     * 參考 https://github.com/ituring/fizzbuzz/pull/1
 6. 審查確認正確後併入 master 發佈
+
 
