@@ -7,6 +7,7 @@ master => branch (modify) => master
 ## Github Flow
 
 * [Git Flow 是什麼？為什麼需要這種東西？](http://gitbook.tw/chapters/gitflow/why-need-git-flow.html)
+* [使用 Git Flow](http://gitbook.tw/chapters/gitflow/using-git-flow.html)
 
 參考： https://github.com/ituring/fizzbuzz/pulls
 
