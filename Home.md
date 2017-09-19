@@ -39,6 +39,7 @@
 [Gitflow]:gitflow.md
 [IDE]:ide.md
 [PhoneGap/Cordova]:PhoneGap.md
+[Document]:document.md
 
 主題             | 說明       
 -----------------|-----------------------------------------------
@@ -47,7 +48,7 @@
 3 [軟體測試]     | [TDD] / [CI] / [DevOps] 
 4 [專案管理]     | [Git] / [Github] / [Gitflow] / [Schedule] / [RUP] / [Agile] / [XP] / [Scrum]
 5 [系統分析]     | [Object] / [UML] / [Refactor] / [DesignPattern] / [Verification]
-6 [產品發行]     | [Npm] / [WebHost] / [AppPublish]
+6 [產品發行]     | [Npm] / [WebHost] / [AppPublish] / [Document]
 
 
 ## 教材來源
