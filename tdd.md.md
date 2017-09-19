@@ -38,7 +38,9 @@
 ## 無顯示瀏覽器 (headless browser) 
 
 * http://phantomjs.org/
-* [浏览器端测试：mocha，chai，phantomjs](http://wiki.jikexueyuan.com/project/node-lessons/mocha-chai-phantomjs.html)
+    * [浏览器端测试：mocha，chai，phantomjs](http://wiki.jikexueyuan.com/project/node-lessons/mocha-chai-phantomjs.html)
+* https://github.com/GoogleChrome/puppeteer
+    * [Automating Google Chrome with Node.js](https://tutorialzine.com/2017/08/automating-google-chrome-with-node-js]
 
 ## Benchmark (花費時間報告，速度比較)
 
