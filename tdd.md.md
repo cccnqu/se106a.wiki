@@ -41,6 +41,8 @@
     * [浏览器端测试：mocha，chai，phantomjs](http://wiki.jikexueyuan.com/project/node-lessons/mocha-chai-phantomjs.html)
 * https://github.com/GoogleChrome/puppeteer
     * [Automating Google Chrome with Node.js](https://tutorialzine.com/2017/08/automating-google-chrome-with-node-js]
+    * [Puppeteer初探--爬取并生成《ES6标准入门》PDF](https://segmentfault.com/a/1190000010736797)
+    * [Puppeteer再探--自动把SF文章推荐到掘金](https://segmentfault.com/a/1190000010813724)
 
 ## Benchmark (花費時間報告，速度比較)
 
