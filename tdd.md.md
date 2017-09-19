@@ -44,3 +44,8 @@
 
 * https://github.com/bestiejs/benchmark.js
 * http://jsperf.com/ (分享 benchmark)
+
+## CI 持續整合
+
+* https://travis-ci.org/
+* [持续集成平台：travis](http://wiki.jikexueyuan.com/project/node-lessons/travis.html)
