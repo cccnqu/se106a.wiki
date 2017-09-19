@@ -34,3 +34,13 @@
     * 操控爬蟲
 * cheerio : https://github.com/cheeriojs/cheerio
     * Node.js 版的 jquery，可抓取網頁內欄位。
+
+## 無顯示瀏覽器 (headless browser) 
+
+* http://phantomjs.org/
+* [浏览器端测试：mocha，chai，phantomjs](http://wiki.jikexueyuan.com/project/node-lessons/mocha-chai-phantomjs.html)
+
+## Benchmark (花費時間報告，速度比較)
+
+* https://github.com/bestiejs/benchmark.js
+* http://jsperf.com/ (分享 benchmark)
