@@ -44,6 +44,15 @@
     * [Puppeteer初探--爬取并生成《ES6标准入门》PDF](https://segmentfault.com/a/1190000010736797)
     * [Puppeteer再探--自动把SF文章推荐到掘金](https://segmentfault.com/a/1190000010813724)
 
+Puppeteer 的功能
+
+* Generate screenshots and PDFs of pages.
+* Crawl a SPA and generate pre-rendered content (i.e. "SSR").
+* Scrape content from websites.
+* Automate form submission, UI testing, keyboard input, etc.
+* Create an up-to-date, automated testing environment. Run your tests directly in the latest version of Chrome using the latest JavaScript and browser features.
+* Capture a timeline trace of your site to help diagnose performance issues.
+
 ## Benchmark (花費時間報告，速度比較)
 
 * https://github.com/bestiejs/benchmark.js
