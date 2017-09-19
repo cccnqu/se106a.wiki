@@ -28,6 +28,8 @@
 
 ## 測試爬蟲
 
+講很多和測試有關的 Node.js 書： [Node.js 实战心得](http://wiki.jikexueyuan.com/project/node-lessons/)
+
 * superagent : http://visionmedia.github.io/superagent/
     * 操控爬蟲
 * cheerio : https://github.com/cheeriojs/cheerio
