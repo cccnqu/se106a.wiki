@@ -35,3 +35,6 @@ From Terminal:
  <press return>
 ```
 
+## 參考文獻
+
+* [為你自己學 Git](http://gitbook.tw/)
