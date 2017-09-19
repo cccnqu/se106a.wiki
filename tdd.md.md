@@ -6,7 +6,7 @@
 
 * https://mochajs.org/
 * 前端的 mocha 測試 -- http://callmenick.com/post/basic-front-end-testing-with-mocha-chai
-
+* [阮一峰:测试框架 Mocha 实例教程](http://www.ruanyifeng.com/blog/2015/12/a-mocha-tutorial-of-examples.html)
 ## Chai -- TDD, BDD 的檢查器
 
 * http://chaijs.com/
@@ -14,9 +14,21 @@
 ## SuperTest -- 前端測試框架
 
 * https://github.com/visionmedia/supertest
+* [Koa and supertest example](https://gist.github.com/yamalight/370306d4027d70dcf29650be9db30f91)
 
 ## istanbul -- 涵蓋度測試
 
 * https://istanbul.js.org/
   * https://github.com/istanbuljs/nyc (the Istanbul command line interface)
   * https://istanbul.js.org/docs/tutorials/mocha/ (說明如何用 nyc + mocha 進行涵蓋度測試)
+
+## debug -- 印除錯訊息與執行時間
+
+* https://github.com/visionmedia/debug
+
+## 測試爬蟲
+
+* superagent : http://visionmedia.github.io/superagent/
+    * 操控爬蟲
+* cheerio : https://github.com/cheeriojs/cheerio
+    * Node.js 版的 jquery，可抓取網頁內欄位。
