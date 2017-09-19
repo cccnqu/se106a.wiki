@@ -14,3 +14,9 @@
 ## SuperTest -- 前端測試框架
 
 * https://github.com/visionmedia/supertest
+
+## istanbul -- 涵蓋度測試
+
+* https://istanbul.js.org/
+  * https://github.com/istanbuljs/nyc (the Istanbul command line interface)
+  * https://istanbul.js.org/docs/tutorials/mocha/ (說明如何用 nyc + mocha 進行涵蓋度測試)
