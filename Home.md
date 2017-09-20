@@ -41,6 +41,7 @@
 [PhoneGap/Cordova]:PhoneGap.md
 [Document]:document.md
 [Build]:build.md
+[版本管理]:version
 
 主題             | 說明       
 -----------------|-----------------------------------------------
