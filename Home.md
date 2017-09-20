@@ -40,16 +40,17 @@
 [IDE]:ide.md
 [PhoneGap/Cordova]:PhoneGap.md
 [Document]:document.md
+[Build]:build.md
 
 主題             | 說明       
 -----------------|-----------------------------------------------
 1 [軟體工程概論] | [Model] / [Requirement] / [Analysis] / [Implementation] /  [Test] / [Release]
 2 [程式實作]     | [NodeJS] / [ElectronJS]/ [PhoneGap/Cordova] / [IDE]
 3 [軟體測試]     | [TDD] / [CI] / [DevOps] 
-4 [專案管理]     | [Git] / [Github] / [Gitflow] / [Schedule] / [RUP] / [Agile] / [XP] / [Scrum]
-5 [系統分析]     | [Object] / [UML] / [Refactor] / [DesignPattern] / [Verification]
-6 [產品發行]     | [Npm] / [WebHost] / [AppPublish] / [Document]
-
+4 [版本管理]     | [Git] / [Github] / [Gitflow]
+5 [專案管理]     | [Schedule] / [RUP] / [Agile] / [XP] / [Scrum]
+6 [系統分析]     | [Object] / [UML] / [Refactor] / [DesignPattern] / [Verification]
+7 [產品發行]     | [Build] / [Npm] / [WebHost] / [AppPublish] / [Document]
 
 ## 教材來源
 
