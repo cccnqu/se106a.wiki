@@ -33,6 +33,8 @@
     * TDD, BDD : http://chaijs.com/
 * Mock :
     * http://sinonjs.org/
+    * [Sinon指南: 使用Mocks, Spies 和 Stubs编写JavaScript测试](http://zcfy.cc/article/sinon-tutorial-javascript-testing-with-mocks-spies-stubs-422.html)
+
 
 ## 覆蓋測試
 
