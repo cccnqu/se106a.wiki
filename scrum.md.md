@@ -2,6 +2,8 @@
 
 ## 流程
 
+https://en.wikipedia.org/wiki/Scrum_(software_development)
+
 ![](https://upload.wikimedia.org/wikipedia/commons/5/58/Scrum_process.svg)
 
 Role
