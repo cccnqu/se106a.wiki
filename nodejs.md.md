@@ -17,6 +17,7 @@
 ## 語法檢查
 
 * standard.js -- https://github.com/standard/standard
+    * https://standardjs.com/rules.html
 
 ## 測試代碼 Test
 
