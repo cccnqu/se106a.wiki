@@ -21,11 +21,11 @@
     * TDD/BDD : 測試案例 => 實作 => 改善 => 下一個循環
 
 
-瀑布模式
+## 瀑布模式
 
 ![瀑布模式](https://cdn.rawgit.com/cccnqu/se106a/gh-pages/waterfall.png)
 
-螺旋模式
+## 螺旋模式
 
 ![螺旋模式](https://cdn.rawgit.com/cccnqu/se106a/gh-pages/spiral.png)
 
