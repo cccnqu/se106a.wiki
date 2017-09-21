@@ -4,18 +4,19 @@
 * [用十分鐘瞭解JavaScript的模組 -- 《還有關於npm套件管理的那些事情》](https://www.slideshare.net/ccckmit/javascript-npm)
 * [用十分鐘瞭解 《JavaScript的程式世界》](https://www.slideshare.net/ccckmit/javascript-65883956)
 
+## Node.js 基礎
+
+* 以登入功能為例 -- userManager.login(id, password)
+
 ## 除錯
 
-* node-inspector
-* require('debug')(<type>)
+* node-inspector : https://github.com/node-inspector/node-inspector
+* require('debug')(<type>) -- https://www.npmjs.com/package/debug
 * visual studio code -- debug 
 
+## 語法檢查
 
-## 專案建置 Build
-
-Gulp : concat, minify, uglify, sass=>css,
-Grunt
-Webpack
+* standard.js -- https://github.com/standard/standard
 
 ## 測試代碼 Test
 
@@ -25,11 +26,6 @@ Webpack
 * Mock :
     * http://sinonjs.org/
 
-## 持續整合
-
-* Jenkins : 
-
-
 ## 覆蓋測試
 
 * https://coveralls.io/
@@ -38,11 +34,40 @@ Webpack
 
 * https://github.com/alexfernandez/loadtest
 
+## 自行撰寫測試程式
+
+https://github.com/mikolalysenko/ndarray-experiments/blob/master/experiment.js
+
+## 使用系統測試功能
+
+[Easy profiling for Node.js Applications](https://nodejs.org/en/docs/guides/simple-profiling/)
+
+[Node.js 性能调优之CPU篇(一)——perf+火焰图](https://zhuanlan.zhihu.com/p/27147421) 
+
+[Performance testing our NodeJS API](https://raygun.com/blog/performance-testing-nodejs-api/)
+
+以下參數目前似乎只有 linux 能用！
+
+```
+$ node --perf_basic_prof <file> 
+```
+
 ## Test-Case Generator
 
 * https://github.com/niteshpsit/test-generator
     * Test Cases Generator For RESTful APIS or node apis , token or cookies based
 * [How can I dynamically generate test cases in javascript/node?](https://stackoverflow.com/questions/22465431/how-can-i-dynamically-generate-test-cases-in-javascript-node)
+
+## 持續整合
+
+* Jenkins : 
+
+## 專案建置 Build
+
+Gulp : concat, minify, uglify, sass=>css,
+Grunt
+Webpack
+
 
 ## 部署代碼
 
@@ -59,26 +84,3 @@ Webpack
 
 * https://github.com/wachunga/omega
 
-# 測試速度
-
-## 自行撰寫測試程式
-
-https://github.com/mikolalysenko/ndarray-experiments/blob/master/experiment.js
-
-## 使用系統測試功能
-
-
-[Easy profiling for Node.js Applications](https://nodejs.org/en/docs/guides/simple-profiling/)
-
-
-
-[Node.js 性能调优之CPU篇(一)——perf+火焰图](https://zhuanlan.zhihu.com/p/27147421) 
-
-[Performance testing our NodeJS API](https://raygun.com/blog/performance-testing-nodejs-api/)
-
-
-以下參數目前似乎只有 linux 能用！
-
-```
-$ node --perf_basic_prof <file> 
-```
