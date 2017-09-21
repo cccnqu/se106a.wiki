@@ -6,8 +6,8 @@
 --------|----------|----------------------
 20170915 | 簡介 | [facebook](https://www.facebook.com/ccckmit/videos/10155529172201893/)
 20170915 | github+markdown | [facebook](https://www.facebook.com/ccckmit/videos/10155529264476893/)
-
-
+20170922 | [node.js](nodejs.md) | youtube
+20170922 | [model](model.md) | youtube
 
 ## 其他軟體工程課程
 
