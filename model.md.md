@@ -8,7 +8,7 @@
 
 ## 開發模式分類
 
-1. 瀑布模式 (Cascading Model)
+1. 瀑布模式 (Waterfall Model)
     * 概念 => 需求分析 => 系統分析 => 系統設計 => 程式實作 => 測試 => 驗收上線
 2. 螺旋模式 (Spiral Model)
     * 決定目標 => 辨認解決風險 => 開發測試 => 計畫下一個循環
@@ -19,6 +19,15 @@
     * Iterative Model: Insecption => Elaboration => Construction => Transition
 5. Agile Process (敏捷模式)
     * TDD/BDD : 測試案例 => 實作 => 改善 => 下一個循環
+
+
+瀑布模式
+
+![瀑布模式](https://cdn.rawgit.com/cccnqu/se106a/gh-pages/waterfall.png)
+
+螺旋模式
+
+![螺旋模式](https://cdn.rawgit.com/cccnqu/se106a/gh-pages/spiral.png)
 
 
 ## RUP 的流程
