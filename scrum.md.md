@@ -1,5 +1,8 @@
+# Scrum 
 
-## Scrum 
+## 流程
+
+![](https://upload.wikimedia.org/wikipedia/commons/b/b4/Scrum_process_zh.svg)
 
 Role
 
