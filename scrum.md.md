@@ -2,7 +2,7 @@
 
 ## 流程
 
-![](https://upload.wikimedia.org/wikipedia/commons/b/b4/Scrum_process_zh.svg)
+![](https://upload.wikimedia.org/wikipedia/commons/5/58/Scrum_process.svg)
 
 Role
 
