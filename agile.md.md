@@ -1,6 +1,6 @@
 # Agile 敏捷軟體開發
 
-Agile Development ~= Test Driven Development (TDD)
+Agile Development ~= 以 TDD 為核心 （Test Driven Development）
 
 ## 觀察 1
 
