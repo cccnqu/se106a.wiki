@@ -42,6 +42,7 @@
 [Document]:document.md
 [Build]:build.md
 [版本管理]:version
+[Kanban]:kanvan.md
 
 主題             | 說明       
 -----------------|-----------------------------------------------
@@ -49,7 +50,7 @@
 2 [程式實作]     | [NodeJS] / [ElectronJS]/ [PhoneGap/Cordova] / [IDE]
 3 [軟體測試]     | [TDD] / [CI] / [DevOps] 
 4 [版本管理]     | [Git] / [Github] / [Gitflow]
-5 [專案管理]     | [Schedule] / [RUP] / [Agile] / [XP] / [Scrum]
+5 [專案管理]     | [Schedule] / [RUP] / [Agile] / [XP] / [Scrum] / [Kanban]
 6 [系統分析]     | [Object] / [UML] / [Refactor] / [DesignPattern] / [Verification]
 7 [產品發行]     | [Build] / [Npm] / [WebHost] / [AppPublish] / [Document]
 
