@@ -6,3 +6,4 @@
 * [Wikipedia:Kanban]
 * [Wikipedia:看板 (軟體開發)]
 
+![](https://upload.wikimedia.org/wikipedia/commons/c/c2/Sample_Kanban_Board.png)
