@@ -14,15 +14,15 @@
 
 ## 其他軟體工程課程
 
-* <https://www.udacity.com/course/how-to-use-git-and-github--ud775>
-* <https://www.udacity.com/course/software-development-process--ud805>
+* <https://www.udacity.com/course/how-to-use-git-and-github--ud775> (讚！）
+* <https://www.udacity.com/course/software-development-process--ud805> (讚！）
     * <https://classroom.udacity.com/courses/ud805>
 
 ## git
 * <https://www.youtube.com/githubguides>
 
 ## 推薦影片
-* [The mind behind Linux](https://www.ted.com/talks/linus_torvalds_the_mind_behind_linux?language=zh-tw)
+* [The mind behind Linux](https://www.ted.com/talks/linus_torvalds_the_mind_behind_linux?language=zh-tw) (讚！）
 * [Day in the Life: Software Engineer](https://www.youtube.com/watch?v=vt79JcPfZQA)
 * [用十分鐘搞懂 《系統分析、軟體工程、專案管理與設計模式》](https://www.youtube.com/watch?v=05GLOhSeQkU)
 * [用JavaScript 實踐《軟體工程》的那些事兒！](https://www.youtube.com/watch?v=ZskbAHpi5AU)
