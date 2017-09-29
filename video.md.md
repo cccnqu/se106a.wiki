@@ -25,3 +25,4 @@
 * [The mind behind Linux](https://www.ted.com/talks/linus_torvalds_the_mind_behind_linux?language=zh-tw)
 * [Day in the Life: Software Engineer](https://www.youtube.com/watch?v=vt79JcPfZQA)
 * [用十分鐘搞懂 《系統分析、軟體工程、專案管理與設計模式》](https://www.youtube.com/watch?v=05GLOhSeQkU)
+* [用JavaScript 實踐《軟體工程》的那些事兒！](https://www.youtube.com/watch?v=ZskbAHpi5AU)
