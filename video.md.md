@@ -27,3 +27,4 @@
 * [用十分鐘搞懂 《系統分析、軟體工程、專案管理與設計模式》](https://www.youtube.com/watch?v=05GLOhSeQkU)
 * [用JavaScript 實踐《軟體工程》的那些事兒！](https://www.youtube.com/watch?v=ZskbAHpi5AU)
 * [JavaScript 軟體工程 (2017 AI課堂講解）](https://www.youtube.com/watch?v=cE68KBUXU0k)
+* [用十分鐘瞭解JavaScript的模組 -- 《還有關於npm套件管理的那些事情》](https://www.youtube.com/watch?v=7QNi-XJq4bU)
