@@ -20,3 +20,7 @@
 
 ## git
 * <https://www.youtube.com/githubguides>
+
+## 推薦影片
+* [The mind behind Linux](https://www.ted.com/talks/linus_torvalds_the_mind_behind_linux?language=zh-tw)
+* [Day in the Life: Software Engineer](https://www.youtube.com/watch?v=vt79JcPfZQA)
