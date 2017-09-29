@@ -44,4 +44,6 @@ https://classroom.udacity.com/courses/ud805/lessons/3664268548/concepts/63706860
 
 ## State Transition Diagram
 
+## Reference
+* http://www.dotspace.idv.tw/Jyemii/umlcolumn/articles/umlwriting/UMLBasics/UMLBasics.htm
 
