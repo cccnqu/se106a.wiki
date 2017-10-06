@@ -1,6 +1,26 @@
 # Git 版本控制
 
-歷史： RCS => CVS => SVN => Git
+## 使用 git 時光機
+
+```
+  69  git clone https://github.com/cccnqu/otrak.git
+  70  cd otrak
+  71  ls
+  72  npm install
+  73  mocha
+  74  git checkout 5fca86d
+  75  mocha
+  76  git checkout master
+  77  mocha
+  78  git checkout 5fca86d
+  79  mocha
+  80  git checkout master
+  81  mocha
+```
+
+## git 歷史
+
+RCS => CVS => SVN => Git
 
 * http://learngitbranching.js.org/
 * [Visual Studio Toolbox: Git Fundamentals](https://blogs.msdn.microsoft.com/robertgreen/2017/08/01/visual-studio-toolbox-git-fundamentals/)
