@@ -42,6 +42,8 @@
   * http://book.apebook.org/minghe/koa-action/test/supertest.html
 * cheerio : 可用 jquery style 的方式處理字串
   * https://github.com/cheeriojs/cheerio
+* selenium : http://www.seleniumhq.org/
+  * 對 server 進行測試的工具
 
 
 ## 覆蓋測試
