@@ -35,6 +35,14 @@
     * http://sinonjs.org/
     * [Sinon指南: 使用Mocks, Spies 和 Stubs编写JavaScript测试](http://zcfy.cc/article/sinon-tutorial-javascript-testing-with-mocks-spies-stubs-422.html)
 
+## web server 測試
+
+* supertest : 可測試 server 的回傳內容是否正確
+  * https://github.com/visionmedia/supertest
+  * http://book.apebook.org/minghe/koa-action/test/supertest.html
+* cheerio : 可用 jquery style 的方式處理字串
+  * https://github.com/cheeriojs/cheerio
+
 
 ## 覆蓋測試
 
