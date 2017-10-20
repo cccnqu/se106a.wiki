@@ -34,11 +34,9 @@
     * Mocha : https://mochajs.org/
     * TDD, BDD : http://chaijs.com/
 
-### 偽裝 Mock
+### Electron 桌面網頁型視窗程式測試
 
-* Mock :
-    * http://sinonjs.org/
-    * [Sinon指南: 使用Mocks, Spies 和 Stubs编写JavaScript测试](http://zcfy.cc/article/sinon-tutorial-javascript-testing-with-mocks-spies-stubs-422.html)
+* Spectron : https://github.com/electron/spectron
 
 ### web server 測試
 
@@ -47,8 +45,11 @@
   * http://book.apebook.org/minghe/koa-action/test/supertest.html
 * cheerio : 可用 jquery style 的方式處理字串
   * https://github.com/cheeriojs/cheerio
+
+### 瀏覽器測試 (headless browser)
+
+* PhantomJS : http://phantomjs.org/
 * selenium : http://www.seleniumhq.org/
-  * 對 server 進行測試的工具
 
 ### 覆蓋測試
 
@@ -86,6 +87,13 @@ $ node --perf_basic_prof <file>
 
 * Jenkins : https://jenkins.io/
 * TravisCI : https://travis-ci.org/ 
+
+### 偽裝 Mock
+
+* Mock :
+    * http://sinonjs.org/
+    * [Sinon指南: 使用Mocks, Spies 和 Stubs编写JavaScript测试](http://zcfy.cc/article/sinon-tutorial-javascript-testing-with-mocks-spies-stubs-422.html)
+
 
 ## 專案建置 Build
 
