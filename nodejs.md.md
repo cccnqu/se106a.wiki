@@ -33,6 +33,7 @@
 * Test
     * Mocha : https://mochajs.org/
     * TDD, BDD : http://chaijs.com/
+    * AVA : https://github.com/avajs/ava
 
 ### Electron 桌面網頁型視窗程式測試
 
