@@ -26,16 +26,21 @@
 * standard.js -- https://github.com/standard/standard
     * https://standardjs.com/rules.html
 
-## 測試代碼 Test
+## 測試 Test
+
+### 基礎測試
 
 * Test
     * Mocha : https://mochajs.org/
     * TDD, BDD : http://chaijs.com/
+
+### 偽裝 Mock
+
 * Mock :
     * http://sinonjs.org/
     * [Sinon指南: 使用Mocks, Spies 和 Stubs编写JavaScript测试](http://zcfy.cc/article/sinon-tutorial-javascript-testing-with-mocks-spies-stubs-422.html)
 
-## web server 測試
+### web server 測試
 
 * supertest : 可測試 server 的回傳內容是否正確
   * https://github.com/visionmedia/supertest
@@ -45,20 +50,19 @@
 * selenium : http://www.seleniumhq.org/
   * 對 server 進行測試的工具
 
-
-## 覆蓋測試
+### 覆蓋測試
 
 * https://coveralls.io/
 
-## LoadTest
+### LoadTest
 
 * https://github.com/alexfernandez/loadtest
 
-## 自行撰寫測試程式
+### 自行撰寫測試程式
 
 https://github.com/mikolalysenko/ndarray-experiments/blob/master/experiment.js
 
-## 使用系統測試功能
+### 使用系統測試功能
 
 [Easy profiling for Node.js Applications](https://nodejs.org/en/docs/guides/simple-profiling/)
 
@@ -72,22 +76,23 @@ https://github.com/mikolalysenko/ndarray-experiments/blob/master/experiment.js
 $ node --perf_basic_prof <file> 
 ```
 
-## Test-Case Generator
+### Test-Case Generator
 
 * https://github.com/niteshpsit/test-generator
     * Test Cases Generator For RESTful APIS or node apis , token or cookies based
 * [How can I dynamically generate test cases in javascript/node?](https://stackoverflow.com/questions/22465431/how-can-i-dynamically-generate-test-cases-in-javascript-node)
 
-## 持續整合
+### 持續整合
 
-* Jenkins : 
+* Jenkins : https://jenkins.io/
+* TravisCI : https://travis-ci.org/ 
 
 ## 專案建置 Build
 
 Gulp : concat, minify, uglify, sass=>css,
 Grunt
 Webpack
-
+Make
 
 ## 部署代碼
 
