@@ -52,6 +52,7 @@
 * selenium : http://www.seleniumhq.org/
 * Puppeteer : https://github.com/GoogleChrome/puppeteer
   * Headless Chrome : https://developers.google.com/web/updates/2017/04/headless-chrome
+  * 優點：使用 async/await
 
 ### 覆蓋測試
 
