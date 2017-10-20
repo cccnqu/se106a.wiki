@@ -34,6 +34,7 @@
     * Mocha : https://mochajs.org/
     * TDD, BDD : http://chaijs.com/
     * AVA : https://github.com/avajs/ava
+    * Jasmine : https://github.com/jasmine/jasmine
 
 ### Electron 桌面網頁型視窗程式測試
 
