@@ -50,6 +50,8 @@
 
 * PhantomJS : http://phantomjs.org/
 * selenium : http://www.seleniumhq.org/
+* Puppeteer : https://github.com/GoogleChrome/puppeteer
+  * Headless Chrome : https://developers.google.com/web/updates/2017/04/headless-chrome
 
 ### 覆蓋測試
 
