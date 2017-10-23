@@ -30,6 +30,7 @@
 
 * https://macacajs.com/ -- 用户端软件的测试解决方案
   * [Macaca Electron 驱动开发实录](https://cnodejs.org/topic/572c6ee4afd3b34a17ff409d)
+  * https://github.com/meowtec/macaca-electron-test-sample-weibo/blob/master/test/weibo.test.js
 
 ### 基礎測試
 
