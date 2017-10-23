@@ -62,3 +62,13 @@ Puppeteer 的功能
 
 * https://travis-ci.org/
 * [持续集成平台：travis](http://wiki.jikexueyuan.com/project/node-lessons/travis.html)
+
+## PC 端測試
+
+* https://baike.baidu.com/item/QTP
+* https://learngeb-ebook.readbook.tw/intro/selenium.html
+
+## 手機 APP 測試
+
+* http://appium.io/
+  * [Appium (1)：App 測試自動化框架](https://medium.com/@kentchen_tw/appium-1-app-%E6%B8%AC%E8%A9%A6%E8%87%AA%E5%8B%95%E5%8C%96%E6%A1%86%E6%9E%B6-c929d8f7a439)
