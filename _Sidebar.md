@@ -5,6 +5,7 @@
     * [程式區](../)
     * [教學錄影](video.md)
     * [課程大綱](lecture.md)
+    * [投影片](slide.md)
 * [簡介](overview.md)
     * [Model](model.md)
 * [分析](analysis.md)
