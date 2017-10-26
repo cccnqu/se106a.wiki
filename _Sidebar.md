@@ -4,6 +4,7 @@
     * [課程地圖](https://github.com/cccnqu/ccc/wiki/course.md)
     * [程式區](../)
     * [教學錄影](video.md)
+    * [時程大綱](schedule.md)
 * [簡介](overview.md)
     * [Model](model.md)
 * [分析](analysis.md)
