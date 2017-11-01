@@ -8,3 +8,5 @@ UML : Use-Case + Class + Sequence Diagram + ....
 
 資料流 + 流程圖
 
+## 分析案例
+* [購物網站規格與V模型 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/WebShoppingSpec_V_25.pdf)
