@@ -5,7 +5,6 @@
 * [用十分鐘瞭解《大學專題的那些事兒》！](https://www.slideshare.net/ccckmit/ss-67436152)
 
 ## 參考投影片
-## 分析案例
 * [購物網站規格與V模型 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/WebShoppingSpec_V_25.pdf)
 * [黑箱測試 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/UTPartitionMethod_11.pdf)
 * [軟體流程管理 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/014_2017_95.pdf)
