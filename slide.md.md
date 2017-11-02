@@ -22,6 +22,12 @@
   * 每⽇Scrum会议: （1）自上次会议以来完成了哪些工作？（2）在下次会议前有哪些工作会被做完？（3）遇到了什么阻碍？
 * [Scrum懶人包 – 10分鐘讀懂Scrum與敏捷軟體開發入門（含中文英文名詞對照）](https://funevo.com/2015/06/27/scrum-ru-men-jie-shao-xin-shou-zhi-nan-introduce/)
   * [今天拜飛機了沒？ – 談敏捷開發中的貨物崇拜](https://funevo.com/2016/04/06/cargo-cult-agile-min-jie-bai-fei-ji/)
+  * [一些產品負責人的怪味道 – 談Scrum Product Owner常見的誤區](https://funevo.com/2015/06/03/po-product-owner-scrum-smell-guai-wei-dao-bu-gai-zuo-de-shi/)
+* [北京敏捷開發的常見誤區匯總](https://read01.com/AE36dN.html#.WfsTf9WWZkh)
+  * [敏捷軟體開發VS傳統軟體工程](https://read01.com/zh-tw/gn6m6d.html#.WfsUD9WWZkh)
+  * [二、傳統過程模型](https://read01.com/GdQ3ND.html#.WfsUEtWWZkh)
+  * [敏捷軟體開發讀書筆記](https://read01.com/RKozzQ.html#.WfsUhNWWZkg)
+  * [敏捷視界：系統的告訴你什麼是敏捷開發？](https://read01.com/6745NM.html#.WfsUrtWWZkh) 「在敏捷軟體開發的過程中，我們每兩周都會得到一個可以工作的軟體，」Fowler介紹，「這種非常短的循環，使終端客戶可以及時、快速地看到他們花錢構建的軟體是一個什麼樣的結果。」
 * [Scrum 指南 (PDF)](http://scrumguides.azurewebsites.net/docs/scrumguide/v1/Scrum-Guide-TW.pdf)
 * [Agile 原則和價值，作者：Jeff Sutherland](https://msdn.microsoft.com/zh-tw/library/dd997578(v=vs.120).aspx)
 * [UP 統一軟體開發過程](http://wiki.mbalib.com/zh-tw/%E7%BB%9F%E4%B8%80%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%BF%87%E7%A8%8B)
