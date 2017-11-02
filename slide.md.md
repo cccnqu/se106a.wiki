@@ -11,6 +11,11 @@
 * [Sofware Team Organizations (PDF)](https://www.slideshare.net/drdenizkilinc/sofware-team-organizations) (讚！)
 * [購物網站規格與V模型 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/WebShoppingSpec_V_25.pdf) (讚！)
 * [自動化測試建置與部署](http://www.cc.ntut.edu.tw/~jykuo/train/001BuildToolLab_2017_33.pdf) (讚！)
+* [敏捷視界：系統的告訴你什麼是敏捷開發？](https://read01.com/6745NM.html#.WfsUrtWWZkh) 
+  * 「在敏捷軟體開發的過程中，我們每兩周都會得到一個可以工作的軟體，」Fowler介紹，「這種非常短的循環，使終端客戶可以及時、快速地看到他們花錢構建的軟體是一個什麼樣的結果。」
+  * 在Capital One，大的IT項目會被拆分成多個子項目，安排給各"敏捷團隊"，這種方式在"敏捷開發"中叫"蜂巢式（swarming）"，所有過程由一名項目經理控制。
+  * Bailar將項目拆分，從舊的"瀑布式"開發轉變為"並列式"開發，形成了"敏捷開發"所倡導的精幹而靈活的開發團隊，並將開發階段分成30天一個周期，進行"衝刺"--每個衝刺始於一個啟動會議，到下個衝刺前結束。
+  * 1) 注重概念和架構設計，而輕詳細設計 2) SWOT分析 3) 業務和客戶驅動，而非技術驅動 4) 時刻考慮版本兼容性 5) 輕文檔，但非無文檔
 * [Scrum理论与实践的轻量级指南 第2.0版 (PDF)](http://scrumprimer.org/primers/zh-cn_scrumprimer20.pdf) (讚！ 重要，完整！)
   * 注意：在Scrum中完全没有项目经理这个角色。这是因为不需要。项目经理的传统职责已经被分开并分配在Scrum的三个角色中了，主要是给了团队和产品负责人，而不是ScrumMaster。在实践Scrum时加入一个项目经理意味着对Scrum基本的理解错误 ...
   * 团队中的每个成员都只是“团队成员”。请注意在采用Scrum的团体中没有任何固定的专业头衔。不会有业务分析员，没有数据管理员，没有架构师，没有团队组长，没有交互/用户体验设计师，也没有程序员，他们在每个Sprint中以任何恰当的方式一起工作来达到他们为自己设置的目标。
@@ -27,11 +32,6 @@
   * [敏捷軟體開發VS傳統軟體工程](https://read01.com/zh-tw/gn6m6d.html#.WfsUD9WWZkh)
   * [二、傳統過程模型](https://read01.com/GdQ3ND.html#.WfsUEtWWZkh)
   * [敏捷軟體開發讀書筆記](https://read01.com/RKozzQ.html#.WfsUhNWWZkg)
-* [敏捷視界：系統的告訴你什麼是敏捷開發？](https://read01.com/6745NM.html#.WfsUrtWWZkh) 
-  * 「在敏捷軟體開發的過程中，我們每兩周都會得到一個可以工作的軟體，」Fowler介紹，「這種非常短的循環，使終端客戶可以及時、快速地看到他們花錢構建的軟體是一個什麼樣的結果。」
-  * 在Capital One，大的IT項目會被拆分成多個子項目，安排給各"敏捷團隊"，這種方式在"敏捷開發"中叫"蜂巢式（swarming）"，所有過程由一名項目經理控制。
-  * Bailar將項目拆分，從舊的"瀑布式"開發轉變為"並列式"開發，形成了"敏捷開發"所倡導的精幹而靈活的開發團隊，並將開發階段分成30天一個周期，進行"衝刺"--每個衝刺始於一個啟動會議，到下個衝刺前結束。
-  * 1) 注重概念和架構設計，而輕詳細設計 2) SWOT分析 3) 業務和客戶驅動，而非技術驅動 4) 時刻考慮版本兼容性 5) 輕文檔，但非無文檔
 * [Scrum 指南 (PDF)](http://scrumguides.azurewebsites.net/docs/scrumguide/v1/Scrum-Guide-TW.pdf)
 * [Agile 原則和價值，作者：Jeff Sutherland](https://msdn.microsoft.com/zh-tw/library/dd997578(v=vs.120).aspx)
 * [UP 統一軟體開發過程](http://wiki.mbalib.com/zh-tw/%E7%BB%9F%E4%B8%80%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E8%BF%87%E7%A8%8B)
