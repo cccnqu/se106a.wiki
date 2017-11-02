@@ -11,6 +11,8 @@
 * [Sofware Team Organizations (PDF)](https://www.slideshare.net/drdenizkilinc/sofware-team-organizations) (讚！)
 * [購物網站規格與V模型 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/WebShoppingSpec_V_25.pdf) (讚！)
 * [自動化測試建置與部署](http://www.cc.ntut.edu.tw/~jykuo/train/001BuildToolLab_2017_33.pdf) (讚！)
+* [Scrum懶人包 – 10分鐘讀懂Scrum與敏捷軟體開發入門（含中文英文名詞對照）](https://funevo.com/2015/06/27/scrum-ru-men-jie-shao-xin-shou-zhi-nan-introduce/)
+* [Scrum 指南 (PDF)](http://scrumguides.azurewebsites.net/docs/scrumguide/v1/Scrum-Guide-TW.pdf)
 * [黑箱測試 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/UTPartitionMethod_11.pdf)
 * [軟體流程管理 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/014_2017_95.pdf)
 * [軟體測試靜態分析_設計規範 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/02static_prog_principle_52.pdf)
