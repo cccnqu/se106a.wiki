@@ -8,10 +8,14 @@
 * [現代教育制度是怎樣形成的呢？ (從新教改革到普魯士的義務教育)](https://www.slideshare.net/ccckmit/ss-81261463)
 
 ## 參考投影片
+* [系統分析與設計](https://oosad.readbook.tw/) (讚！)
+  * yUML : http://yuml.me/ (用 快速文字就可以畫 UML 圖的工具)
+  * Plant UML : http://www.plantuml.com/plantuml/ (用 快速文字就可以畫 UML 圖的工具)
 * [Sofware Team Organizations (PDF)](https://www.slideshare.net/drdenizkilinc/sofware-team-organizations) (讚！)
 * [購物網站規格與V模型 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/WebShoppingSpec_V_25.pdf) (讚！)
 * [自動化測試建置與部署](http://www.cc.ntut.edu.tw/~jykuo/train/001BuildToolLab_2017_33.pdf) (讚！)
 * [Scrum理论与实践的轻量级指南 第2.0版 (PDF)](http://scrumprimer.org/primers/zh-cn_scrumprimer20.pdf) (讚！)
+  * 注意：在Scrum中完全没有项目经理这个角色。这是因为不需要。项目经理的传统职责已经被分开并分配在Scrum的三个角色中了，主要是给了团队和产品负责人，而不是ScrumMaster。在实践Scrum时加入一个项目经理意味着对Scrum基本的理解错误 ...
 * [Scrum懶人包 – 10分鐘讀懂Scrum與敏捷軟體開發入門（含中文英文名詞對照）](https://funevo.com/2015/06/27/scrum-ru-men-jie-shao-xin-shou-zhi-nan-introduce/)
   * [今天拜飛機了沒？ – 談敏捷開發中的貨物崇拜](https://funevo.com/2016/04/06/cargo-cult-agile-min-jie-bai-fei-ji/)
 * [Scrum 指南 (PDF)](http://scrumguides.azurewebsites.net/docs/scrumguide/v1/Scrum-Guide-TW.pdf)
