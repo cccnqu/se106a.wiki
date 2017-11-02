@@ -10,6 +10,7 @@
 ## 參考投影片
 * [Sofware Team Organizations (PDF)](https://www.slideshare.net/drdenizkilinc/sofware-team-organizations) (讚！)
 * [購物網站規格與V模型 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/WebShoppingSpec_V_25.pdf) (讚！)
+* [自動化測試建置與部署](http://www.cc.ntut.edu.tw/~jykuo/train/001BuildToolLab_2017_33.pdf) (讚！)
 * [黑箱測試 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/UTPartitionMethod_11.pdf)
 * [軟體流程管理 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/014_2017_95.pdf)
 * [軟體測試靜態分析_設計規範 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/02static_prog_principle_52.pdf)
@@ -28,7 +29,6 @@
 * [A Project Tracking System Project Execution Plan (PEP) Version: 1.1](http://www.cc.ntut.edu.tw/~cliu/courses/se/project/PEP_Sample.pdf)
 * [效能測試](http://www.cc.ntut.edu.tw/~jykuo/train/performance_36.pdf)
 * [Web Application 功能測試 SeleniumHQ + JUnit](http://www.cc.ntut.edu.tw/~jykuo/train/WebShoppingFunWebJUnit_12.pdf)
-* [自動化測試建置與部署](http://www.cc.ntut.edu.tw/~jykuo/train/001BuildToolLab_2017_33.pdf)
 * [程式碼建立和執行單元測試 Visual Studio 2015 ](http://www.cc.ntut.edu.tw/~jykuo/train/VS2015UT.pdf)
 * [C Unit Test Code Coverage](http://www.cc.ntut.edu.tw/~jykuo/course/CUnitCodeCoverage.pdf)
 * [GoogleTest 與 Compiler 設定教學](http://www.cc.ntut.edu.tw/~jykuo/course/GoogleTestSetup.pdf)
