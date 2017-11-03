@@ -9,6 +9,7 @@
 
 ## 參考投影片
 * [Sofware Team Organizations (PDF)](https://www.slideshare.net/drdenizkilinc/sofware-team-organizations) (讚！)
+  * [Team structure](https://www.slideshare.net/ssusere62027/team-structure-11754492)
 * [購物網站規格與V模型 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/WebShoppingSpec_V_25.pdf) (讚！)
 * [自動化測試建置與部署](http://www.cc.ntut.edu.tw/~jykuo/train/001BuildToolLab_2017_33.pdf) (讚！)
 * [敏捷視界：系統的告訴你什麼是敏捷開發？](https://read01.com/6745NM.html#.WfsUrtWWZkh) 
