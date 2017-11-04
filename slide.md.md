@@ -8,6 +8,9 @@
 * [現代教育制度是怎樣形成的呢？ (從新教改革到普魯士的義務教育)](https://www.slideshare.net/ccckmit/ss-81261463)
 
 ## 參考投影片
+* [LECTURE NOTES ON SOFTWARE ENGINEERING Course Code: BCS-306](http://www.vssut.ac.in/lecture_notes/lecture1428551142.pdf)
+ (讚!)
+  * 基本上是一本完整的書了...
 * [Sofware Team Organizations (PDF)](https://www.slideshare.net/drdenizkilinc/sofware-team-organizations) (讚！)
   * [Team structure](https://www.slideshare.net/ssusere62027/team-structure-11754492)
 * [購物網站規格與V模型 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/WebShoppingSpec_V_25.pdf) (讚！)
