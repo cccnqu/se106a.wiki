@@ -11,6 +11,7 @@
 * [LECTURE NOTES ON SOFTWARE ENGINEERING Course Code: BCS-306](http://www.vssut.ac.in/lecture_notes/lecture1428551142.pdf)
  (讚!)
   * 基本上是一本完整的書了...
+* [System Analysis & Design (Book PDF)](http://www.saigontech.edu.vn/faculty/huynq/SAD/Systems_Analysis_Design_UML_5th%20ed.pdf)
 * [Sofware Team Organizations (PDF)](https://www.slideshare.net/drdenizkilinc/sofware-team-organizations) (讚！)
   * [Team structure](https://www.slideshare.net/ssusere62027/team-structure-11754492)
 * [購物網站規格與V模型 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/WebShoppingSpec_V_25.pdf) (讚！)
