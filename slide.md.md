@@ -16,7 +16,7 @@
 * http://www.resource.mitfiles.com/IT/II%20year/IV%20sem/Software%20Engineering/books/Pressman__Software_Engineering.pdf
 * http://web.firat.edu.tr/mbaykara/softwareengineering.pdf
 * https://doc.lagout.org/science/0_Computer%20Science/Software%20Engineering%2C%208th%20Edition.pdf
- & * [Sofware Team Organizations (PDF)](https://www.slideshare.net/drdenizkilinc/sofware-team-organizations) (讚！)
+* [Sofware Team Organizations (PDF)](https://www.slideshare.net/drdenizkilinc/sofware-team-organizations) (讚！)
   * [Team structure](https://www.slideshare.net/ssusere62027/team-structure-11754492)
 * [購物網站規格與V模型 (PDF)](http://www.cc.ntut.edu.tw/~jykuo/train/WebShoppingSpec_V_25.pdf) (讚！)
 * [自動化測試建置與部署](http://www.cc.ntut.edu.tw/~jykuo/train/001BuildToolLab_2017_33.pdf) (讚！)
