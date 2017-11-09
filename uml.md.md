@@ -46,4 +46,7 @@ https://classroom.udacity.com/courses/ud805/lessons/3664268548/concepts/63706860
 
 ## Reference
 * http://www.dotspace.idv.tw/Jyemii/umlcolumn/articles/umlwriting/UMLBasics/UMLBasics.htm
+* [系統分析與設計](https://oosad.readbook.tw/) (讚！)
+  * yUML : http://yuml.me/ (用 快速文字就可以畫 UML 圖的工具) (付費！)
+  * Plant UML : http://www.plantuml.com/plantuml/ (用 快速文字就可以畫 UML 圖的工具) (讚！)
 
