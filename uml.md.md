@@ -18,6 +18,7 @@
   * （11）活動圖型 - http://www.codedata.com.tw/java/umltutorial-11/
   * https://github.com/macdidi5/UMLTutorial
 * [書籍：學習物件導向系統開發的六門課PDF](http://rapid.lib.ncu.edu.tw:8080/eDB/database/20130402.pdf)
+  * [Google Play 電子書](https://play.google.com/store/books/details/%E6%9B%B9%E6%B0%B8%E5%BF%A0_%E5%AD%B8%E7%BF%92%E7%89%A9%E4%BB%B6%E5%B0%8E%E5%90%91%E7%B3%BB%E7%B5%B1%E9%96%8B%E7%99%BC%E7%9A%84%E5%85%AD%E9%96%80%E8%AA%B2?id=ULJuAgAAQBAJ)
 * 範例: https://www.uml-diagrams.org/index-examples.html
   * https://www.slideshare.net/ramakantsoni/atm-system-uml-diagrams
 
