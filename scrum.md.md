@@ -1,5 +1,9 @@
 # Scrum 
 
+## 重要文件
+
+* [Scrum 指南 (PDF)](http://scrumguides.azurewebsites.net/docs/scrumguide/v1/Scrum-Guide-TW.pdf)
+
 ## 流程
 
 https://en.wikipedia.org/wiki/Scrum_(software_development)
@@ -41,6 +45,5 @@ Product backlog => Sprint Planning (Sprint backlog) =>
   * [敏捷軟體開發VS傳統軟體工程](https://read01.com/zh-tw/gn6m6d.html#.WfsUD9WWZkh)
   * [二、傳統過程模型](https://read01.com/GdQ3ND.html#.WfsUEtWWZkh)
   * [敏捷軟體開發讀書筆記](https://read01.com/RKozzQ.html#.WfsUhNWWZkg)
-* [Scrum 指南 (PDF)](http://scrumguides.azurewebsites.net/docs/scrumguide/v1/Scrum-Guide-TW.pdf)
 * [Agile 原則和價值，作者：Jeff Sutherland](https://msdn.microsoft.com/zh-tw/library/dd997578(v=vs.120).aspx)
 
