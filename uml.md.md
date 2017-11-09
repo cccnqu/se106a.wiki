@@ -2,6 +2,8 @@
 
 ## 簡介
 
+* 投影片: https://www.slideshare.net/tuanhaparis/uml-unified-modeling-language-54157690
+  * https://www.slideshare.net/AshishJha15/uml-15040939
 * UML超新手入門 -- http://www.codedata.com.tw/java/michael
   * （1）UML概論 -- http://www.codedata.com.tw/java/umltutorial-01/
   * （2）類別圖型 – 類別節點 -- http://www.codedata.com.tw/java/umltutorial-02/
@@ -15,11 +17,9 @@
   * （10）狀態圖型 - http://www.codedata.com.tw/java/umltutorial-10/
   * （11）活動圖型 - http://www.codedata.com.tw/java/umltutorial-11/
   * https://github.com/macdidi5/UMLTutorial
+* [書籍：學習物件導向系統開發的六門課PDF](http://rapid.lib.ncu.edu.tw:8080/eDB/database/20130402.pdf)
 * 範例: https://www.uml-diagrams.org/index-examples.html
   * https://www.slideshare.net/ramakantsoni/atm-system-uml-diagrams
-* 投影片: https://www.slideshare.net/tuanhaparis/uml-unified-modeling-language-54157690
-  * https://www.slideshare.net/AshishJha15/uml-15040939
-
 
 ## 工具 
 
