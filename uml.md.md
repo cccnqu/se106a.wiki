@@ -3,14 +3,17 @@
 ## 簡介
 
 * 投影片: https://www.slideshare.net/tuanhaparis/uml-unified-modeling-language-54157690
+  * https://www.slideshare.net/AshishJha15/uml-15040939
 * 範例: https://www.uml-diagrams.org/index-examples.html
+  * https://www.slideshare.net/ramakantsoni/atm-system-uml-diagrams
 
 
-## 工具 PlantUML
+## 工具 
 
 * Plant UML : http://www.plantuml.com/plantuml/ (用 快速文字就可以畫 UML 圖的工具) (讚！)
   * [Drawing UML with PlantUML (PDF)](http://plantuml.com/PlantUML_Language_Reference_Guide.pdf)
-
+* https://www.softwareideas.net/
+* http://staruml.io/
 
 ## UML 圖形
 
