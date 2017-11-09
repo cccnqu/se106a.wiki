@@ -1,4 +1,7 @@
-## 測試驅動開發
+# TDD/BDD 測試驅動開發
+
+* [【單元測試】改變了我程式設計的思維方式](http://www.codedata.com.tw/java/unit-test-four-dimensions)
+* [【單元測試】的四面向](http://www.codedata.com.tw/java/unit-test-four-dimensions)
 
 先寫測試案例，然後才寫被測試模組與函數。
 
