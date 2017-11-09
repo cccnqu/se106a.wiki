@@ -2,7 +2,7 @@
 
 ## 簡介
 
-* UML超新手入門
+* UML超新手入門 -- http://www.codedata.com.tw/java/michael
   * （1）UML概論 -- http://www.codedata.com.tw/java/umltutorial-01/
   * （2）類別圖型 – 類別節點 -- http://www.codedata.com.tw/java/umltutorial-02/
   * （3）類別圖型 - 結合關係 -- http://www.codedata.com.tw/java/umltutorial-03/
