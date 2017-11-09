@@ -46,7 +46,7 @@
 [GithubFlow]:githubflow.md
 [C]:c.md
 [Team]:team.md
-[DataModel]:dataModel.md
+[Database]:database.md
 
 主題             | 說明       
 -----------------|-----------------------------------------------
@@ -55,7 +55,7 @@
 3 [軟體測試]     | [TDD] / [CI] / [DevOps] 
 4 [版本管理]     | [Git] / [Github] / [Gitflow] / [GithubFlow]
 5 [專案管理]     | [Team] / [Schedule] / [RUP] / [Agile] / [XP] / [Scrum] / [Kanban]
-6 [系統分析]     | [DataModel] / [Object] / [UML] / [Refactor] / [DesignPattern] / [Verification]
+6 [系統分析]     | [Database] / [Object] / [UML] / [Refactor] / [DesignPattern] / [Verification]
 7 [產品發行]     | [Build] / [Npm] / [WebHost] / [AppPublish] / [Document]
 
 ## 教材來源
