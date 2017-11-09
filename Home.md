@@ -45,6 +45,7 @@
 [Kanban]:kanban.md
 [GithubFlow]:githubflow.md
 [C]:c.md
+[Team]:team.md
 
 主題             | 說明       
 -----------------|-----------------------------------------------
@@ -52,7 +53,7 @@
 2 [程式實作]     | [C] / [NodeJS] / [ElectronJS]/ [PhoneGap/Cordova] / [IDE]
 3 [軟體測試]     | [TDD] / [CI] / [DevOps] 
 4 [版本管理]     | [Git] / [Github] / [Gitflow] / [GithubFlow]
-5 [專案管理]     | [Schedule] / [RUP] / [Agile] / [XP] / [Scrum] / [Kanban]
+5 [專案管理]     | [Team] / [Schedule] / [RUP] / [Agile] / [XP] / [Scrum] / [Kanban]
 6 [系統分析]     | [Object] / [UML] / [Refactor] / [DesignPattern] / [Verification]
 7 [產品發行]     | [Build] / [Npm] / [WebHost] / [AppPublish] / [Document]
 
