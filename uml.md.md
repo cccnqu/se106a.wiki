@@ -14,6 +14,7 @@
   * [Drawing UML with PlantUML (PDF)](http://plantuml.com/PlantUML_Language_Reference_Guide.pdf)
 * https://www.softwareideas.net/
 * http://staruml.io/
+  * [StarUML操作](http://cilab.csie.ncu.edu.tw/course/esw/LAB1-1.pdf)
 
 ## UML 圖形
 
