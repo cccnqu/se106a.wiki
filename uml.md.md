@@ -1,5 +1,13 @@
 # UML
 
+## 工具 PlantUML
+
+* Plant UML : http://www.plantuml.com/plantuml/ (用 快速文字就可以畫 UML 圖的工具) (讚！)
+  * [Drawing UML with PlantUML (PDF)](http://plantuml.com/PlantUML_Language_Reference_Guide.pdf)
+
+
+## UML 圖形
+
 1. Structural UML diagrams
     * Class diagram (* : 類別圖)
     * Component diagram (元件圖)
