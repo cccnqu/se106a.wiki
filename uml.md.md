@@ -26,7 +26,7 @@
 ## 工具 
 
 * Plant UML : http://www.plantuml.com/plantuml/ (用 快速文字就可以畫 UML 圖的工具) (讚！)
-  * [Drawing UML with PlantUML (PDF)](http://plantuml.com/PlantUML_Language_Reference_Guide.pdf)
+  * [Drawing UML with PlantUML (PDF)](http://plantuml.com/PlantUML_Language_Reference_Guide.pdf) [中文版](http://translate.plantuml.com/zh/PlantUML_Language_Reference_Guide_ZH.pdf)
 * https://www.softwareideas.net/
 * http://staruml.io/
   * [StarUML操作](http://cilab.csie.ncu.edu.tw/course/esw/LAB1-1.pdf)
