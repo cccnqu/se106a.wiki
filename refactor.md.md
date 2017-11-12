@@ -1,5 +1,7 @@
 # Refactoring (重構)
 
+* [Refactoring Tips by Martin Fowler (Slideshare)](https://www.slideshare.net/redigon/refactoring-1658371)
+
 ## Why ?
 
 1. Requirements Change
