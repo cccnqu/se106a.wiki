@@ -1,3 +1,4 @@
 # Design Pattern (設計模式)
 
-* [Design Patterns](https://www.slideshare.net/soms_1/Design-Patterns-1033051)
+* [Design Patterns (SlideShare)](https://www.slideshare.net/soms_1/Design-Patterns-1033051)
+* [Introduction to Java Design Pattern (中文) (PDF)](http://140.116.249.155/pluginfile.php/459980/mod_resource/content/0/design_pattern.pdf)
