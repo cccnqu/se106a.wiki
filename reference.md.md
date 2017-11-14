@@ -1,18 +1,19 @@
 # 參考文獻
 
+## 網站
+
+* [《約耳談軟體(Joel on Software)》翻譯計畫](http://local.joelonsoftware.com)
+* [周思博趣談軟體](http://chinesetrad.joelonsoftware.com/index.html) (讚！)
+    * https://www.joelonsoftware.com/ (English)
+    * [無痛軟體時程](http://chinesetrad.joelonsoftware.com/Articles/PainlessSoftwareSchedules.html)
+* [Git 版本控制系統](https://ihower.tw/git/)
+
 ## 書籍
 
 * [GitHub入門與實踐](http://www.books.com.tw/products/CN11260570)
 * [現代軟體工程：物件導向軟體發展策略](http://www.books.com.tw/products/0010668398)
 * [ProGit 電子書](https://git-scm.com/book/zh-tw/v1)
 * [构建之法（第三版）](https://book.douban.com/subject/25965995/)
-
-## 網站
-
-* [《約耳談軟體(Joel on Software)》翻譯計畫](http://local.joelonsoftware.com)
-* [周思博趣談軟體](http://chinesetrad.joelonsoftware.com/index.html) (讚！)
-    * [無痛軟體時程](http://chinesetrad.joelonsoftware.com/Articles/PainlessSoftwareSchedules.html)
-* [Git 版本控制系統](https://ihower.tw/git/)
 
 ## 相關課程
 
