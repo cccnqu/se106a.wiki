@@ -1,5 +1,13 @@
 # Git 版本控制
 
+## 版本管理 -- git
+
+* ProGit 電子書 -- https://git-scm.com/book/zh-tw/v1 (讚！)
+* [初心者 Git 上手攻略](https://www.slideshare.net/lkiral/git-34157836) (讚！)
+* [寫給大家的 Git 教學](https://www.slideshare.net/littlebtc/git-5528339)
+* [連猴子都能懂的Git入門指南| 貝格樂（Backlog）](https://backlogtool.com/git-tutorial/tw/)
+* [Git由超淺入超深](https://www.slideshare.net/lambmei/git-44632221)
+
 ## 使用 git 時光機
 
 ```
