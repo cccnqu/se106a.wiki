@@ -6,6 +6,7 @@
     * [教學錄影](video.md)
     * [課程大綱](lecture.md)
     * [投影片](slide.md)
+    * [參考文獻](reference.md)
 * [簡介](overview.md)
     * [Model](model.md)
 * [分析](analysis.md)
