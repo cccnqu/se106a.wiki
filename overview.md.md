@@ -1,5 +1,7 @@
 # 軟體工程簡介
 
+* [約耳測試: 邁向高品質的12個步驟](http://chinesetrad.joelonsoftware.com/Articles/TheJoelTest.html)
+
 ## 起源
 
 一個人：
