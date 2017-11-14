@@ -17,7 +17,7 @@
 ## 網站
 
 * [《約耳談軟體(Joel on Software)》翻譯計畫](http://local.joelonsoftware.com)
-* [周思博趣談軟體](http://chinesetrad.joelonsoftware.com/index.html)
+* [周思博趣談軟體](http://chinesetrad.joelonsoftware.com/index.html) (讚！)
     * [無痛軟體時程](http://chinesetrad.joelonsoftware.com/Articles/PainlessSoftwareSchedules.html)
 * [Git 版本控制系統](https://ihower.tw/git/)
 
