@@ -1,5 +1,7 @@
 # 測試
 
+* [約耳測試: 邁向高品質的12個步驟](http://chinesetrad.joelonsoftware.com/Articles/TheJoelTest.html)
+
 ## 錯誤的類型
 
 IEEE 的定義
