@@ -53,7 +53,7 @@
 主題             | 說明       
 -----------------|-----------------------------------------------
 1 [軟體工程概論] | [Model] / [Requirement] / [Analysis] / [Implementation] /  [Test] / [Release]
-2 [程式實作]     | [C] / [NodeJS] / [ElectronJS]/ [PhoneGap/Cordova] / [IDE]  / [UI] 
+2 [程式實作]     | [C] / [NodeJS] / [ElectronJS]/ [PhoneGap/Cordova] / [IDE]  / [UI/UX]
 3 [軟體測試]     | [TDD] / [CI] / [DevOps] 
 4 [版本管理]     | [Git] / [Github] / [Gitflow] / [GithubFlow]
 5 [專案管理]     | [Team] / [Schedule] / [RUP] / [Agile] / [XP] / [Scrum] / [Kanban]
