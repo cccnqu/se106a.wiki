@@ -1,6 +1,7 @@
 # Refactoring (重構)
 
 * [Refactoring Tips by Martin Fowler (Slideshare)](https://www.slideshare.net/redigon/refactoring-1658371)
+* [7種重構JavaScript程式的樣式: VALUE OBJECTS](https://987.tw/7-patterns-to-refactor-javascript-applications-value-objects/)
 
 ## Why ?
 
