@@ -21,3 +21,7 @@ $ npm publish
 ```
 $ npm run dist // 相當於執行 electron-builder 打包
 ```
+
+用 electron-builder 發行軟體似乎不能不打包，因為像微軟有 signing 的程序，不打包似乎就沒辦法 signing
+
+https://developer.apple.com/library/mac/documentation/Security/Conceptual/CodeSigningGuide/Introduction/Introduction.html
