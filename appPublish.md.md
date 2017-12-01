@@ -2,6 +2,10 @@
 
 ## Node.js 套件發行 -- npm publish
 
+確定 package.json 寫好了之後，執行下列動作：
+
+參考： https://github.com/ccckmit/twcn/blob/master/package.json
+
 ```
 $ npm version patch
 $ git add -A
