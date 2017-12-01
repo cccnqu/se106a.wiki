@@ -9,7 +9,7 @@
 ```
 $ npm version patch
 $ git add -A
-$ git commit -m "..."
+$ git commit -m "what this version for ..."
 $ git push origin master
 $ npm publish
 ```
