@@ -22,6 +22,20 @@ $ npm publish
 $ npm run dist // 相當於執行 electron-builder 打包
 ```
 
+只要指定 "asar": false 似乎就能不要打包成 asar ... 
+
+```
+// package.json
+"build": {
+    "appId": "popcorn-time-desktop",
+    "app-category-type": "public.app-category.video",
+    "asar": false,
+    "win": {
+      "iconUrl": "https://cdn.rawgit.com/amilajack/popcorn-time-desktop/master/app/icons/app.ico"
+    }
+  },
+```
+
 用 electron-builder 發行軟體似乎不能不打包，因為像微軟有 signing 的程序，不打包似乎就沒辦法 signing
 
 * https://developer.apple.com/library/mac/documentation/Security/Conceptual/CodeSigningGuide/Introduction/Introduction.html
