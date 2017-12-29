@@ -6,6 +6,7 @@
 * [假如我是一個 PM？ (軟體專案管理的那些事兒)](https://www.slideshare.net/ccckmit/pm-81399724)
 * [關於人才與組織 (一個大學資工老師的想法)](https://www.slideshare.net/ccckmit/ss-81262462)
 * [現代教育制度是怎樣形成的呢？ (從新教改革到普魯士的義務教育)](https://www.slideshare.net/ccckmit/ss-81261463)
+* [軟體工程(總結篇)](https://docs.google.com/presentation/d/1RT7CvZsVG0ba3Sc14RZfQmJwYJuqfoWpcJyHhJfBKVs/edit?usp=sharing)
 
 ## 參考投影片
 * [LECTURE NOTES ON SOFTWARE ENGINEERING Course Code: BCS-306](http://www.vssut.ac.in/lecture_notes/lecture1428551142.pdf)
