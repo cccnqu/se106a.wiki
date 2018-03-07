@@ -1,5 +1,7 @@
 * 程式設計師說的話和實際上的意思
   * https://www.facebook.com/x43x61x69/posts/853051431498399
+* https://www.facebook.com/yijing1/posts/10155642313309495
+  * 林宜敬 -- 【令人難以理解的軟體工程師生涯】
 * https://www.facebook.com/ccckmit/posts/10155993781376893
 
 ```
