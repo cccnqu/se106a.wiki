@@ -7,6 +7,7 @@
     * [課程大綱](lecture.md)
     * [投影片](slide.md)
     * [參考文獻](reference.md)
+    * [程式幽默](humor.md)
 * [簡介](overview.md)
     * [Model](model.md)
 * [分析](analysis.md)
