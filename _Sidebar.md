@@ -27,5 +27,6 @@
 * [案例研究](case.md)
 * [學員成績](student.md)
 * [演算法](algorithm.md)
+* [展示](demo.md)
 
 
