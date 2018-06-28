@@ -1,5 +1,15 @@
 # 測試
 
+## 軟體工程第一定理 (陳鍾誠)
+
+T = N * F^2
+
+T: 測試的總次數
+N: 開發團隊人數
+F: 總函數量
+
+## 參考
+
 * [約耳測試: 邁向高品質的12個步驟](http://chinesetrad.joelonsoftware.com/Articles/TheJoelTest.html)
 
 ## 錯誤的類型
