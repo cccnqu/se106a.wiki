@@ -1,3 +1,4 @@
+* [工程師應該放心大膽地創造技術負債](https://medium.com/@p5d12000/%E5%B7%A5%E7%A8%8B%E5%B8%AB%E6%87%89%E8%A9%B2%E6%94%BE%E5%BF%83%E5%A4%A7%E8%86%BD%E5%9C%B0%E5%89%B5%E9%80%A0%E6%8A%80%E8%A1%93%E8%B2%A0%E5%82%B5-a8022d85810)
 * 程式設計師說的話和實際上的意思
   * https://www.facebook.com/x43x61x69/posts/853051431498399
 * https://www.facebook.com/yijing1/posts/10155642313309495
